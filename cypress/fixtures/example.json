@@ -1,0 +1,12 @@
+{
+  "user": {
+    "name": "Maria Silva",
+    "email": "maria.silva@example.com",
+    "password": "senha123"
+  },
+  "product": {
+    "id": 101,
+    "name": "Notebook Dell",
+    "price": 3500.00
+  }
+}
